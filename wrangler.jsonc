@@ -7,7 +7,5 @@
     "not_found_handling": "404-page",
     "binding": "ASSETS",
     "run_worker_first": ["/videos/*"]
-  },
-  // Workers Caching: a Cloudflare corta o Range do vídeo (206) a partir da resposta inteira do Worker. O iPhone só toca MP4 com 206.
-  "cache": { "enabled": true }
+  }
 }
