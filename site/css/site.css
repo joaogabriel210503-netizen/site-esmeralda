@@ -138,7 +138,7 @@ body { margin: 0; background: var(--branco); color: var(--tinta); font-family: v
   --site-margem: var(--space-5);
   --site-secao: var(--space-7);
   --site-barra: 68px; /* no celular o aviso quebra em 2 linhas: a barra cabe as duas e os 44 px de toque do "Chamar agora" */
-  --site-topo: 136px;
+  --site-topo: 80px; /* cabeçalho do celular (72 px, com a busca no vão do logo) mais 8 px de folga */
   --site-trilho-item: 66%;
 }
 @media (min-width: 768px) {
@@ -214,15 +214,15 @@ body { background: var(--tinta); }
 /* O padding vertical num link em linha não mexe no layout: só aumenta a área de toque */
 .site-barra__link { padding-block: 12px; color: var(--champanhe); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 
-.site-cabecalho__area { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-rows: 56px auto; column-gap: var(--space-1); row-gap: var(--space-2); padding: var(--space-2) var(--space-4); }
+.site-cabecalho__area { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-rows: 56px; column-gap: var(--space-1); padding: var(--space-2) var(--space-4); }
 .site-cabecalho__area > *, .site-pilula > * { pointer-events: auto; }
 
-/* No celular a pílula some como caixa (display: contents) e a busca desce para a 2ª linha */
+/* No celular a pílula some como caixa (display: contents) e a busca fica no vão entre o logo e o coração, em vez de descer para uma 2ª linha */
 .site-pilula { display: contents; }
 .site-pilula__fundo { grid-row: 1; grid-column: 1 / -1; background: var(--branco); border: 1px solid var(--linha); border-radius: var(--radius-pill); box-shadow: var(--sombra-flutuante); }
 .site-pilula > .es-logo { grid-row: 1; grid-column: 1; align-self: center; margin-left: var(--space-1); }
 .site-nav { display: none; }
-.site-pilula > .site-busca { grid-row: 2; grid-column: 1 / -1; }
+.site-pilula > .site-busca { grid-row: 1; grid-column: 2; align-self: center; margin-left: var(--space-1); }
 .site-pilula > .site-favoritos { grid-row: 1; grid-column: 3; align-self: center; }
 .site-whats-topo { display: none; }
 .site-pilula > .es-menu__botao { grid-row: 1; grid-column: 4; align-self: center; margin-right: var(--space-2); }
@@ -264,21 +264,22 @@ body { background: var(--tinta); }
 }
 
 /* ========== Busca ========== */
-.site-busca { position: relative; display: flex; align-items: center; box-sizing: border-box; height: 48px; background: var(--branco); border: 1px solid var(--linha); border-radius: var(--radius-pill); box-shadow: var(--sombra-flutuante); }
+/* O campo mora dentro da pílula do cabeçalho. No celular ele ocupa só o vão do logo, então não é "relative": a lista ancora no cabeçalho (.site-cabecalho__area) e abre na largura da pílula */
+.site-busca { display: flex; align-items: center; box-sizing: border-box; height: 44px; background: var(--perola); border-radius: var(--radius-pill); } /* sem borda, o campo tem os 44 px inteiros */
 .site-busca:focus-within { outline: 2px solid var(--tinta); outline-offset: 2px; }
-.site-busca__campo { flex: 1; min-width: 0; height: 100%; box-sizing: border-box; padding: 0 0 0 var(--space-5); border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--tinta); font-size: 16px; -webkit-appearance: none; appearance: none; }
+.site-busca__campo { flex: 1; min-width: 0; height: 100%; box-sizing: border-box; padding: 0 0 0 var(--space-4); border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--tinta); font-size: 16px; text-overflow: ellipsis; -webkit-appearance: none; appearance: none; } /* em celular muito estreito (320 px) o texto não cabe inteiro: termina em reticências, sem corte seco */
 .site-busca__campo:focus-visible { outline: none; }
 .site-busca__campo::placeholder { color: var(--tinta-suave); opacity: 1; }
 .site-busca__campo::-webkit-search-cancel-button { -webkit-appearance: none; }
 .site-busca__botao { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: 1px; padding: 0; border: 0; border-radius: var(--radius-round); background: transparent; color: var(--tinta); cursor: pointer; }
-.site-busca__botao:hover { background: var(--perola); }
+.site-busca__botao:hover { background: var(--branco); }
 @media (min-width: 768px) {
-  .site-busca { height: 44px; background: var(--perola); border: 0; box-shadow: none; } /* sem a borda invisível, o campo tem os 44 px inteiros */
-  .site-busca__botao:hover { background: var(--branco); }
+  .site-busca { position: relative; }
+  .site-busca__campo { padding-left: var(--space-5); }
 }
 
-.site-busca__lista { position: absolute; top: calc(100% + var(--space-2)); left: 0; right: 0; z-index: 4; display: flex; flex-direction: column; gap: var(--space-4); box-sizing: border-box; max-height: min(70vh, 520px); overflow-y: auto; overscroll-behavior: contain; padding: var(--space-5); background: var(--branco); border: 1px solid var(--linha); border-radius: var(--radius-lg); box-shadow: var(--sombra-flutuante); }
-@media (min-width: 768px) { .site-busca__lista { left: auto; width: 420px; } }
+.site-busca__lista { position: absolute; top: 100%; left: var(--space-4); right: var(--space-4); z-index: 4; display: flex; flex-direction: column; gap: var(--space-4); box-sizing: border-box; max-height: min(70vh, 520px); overflow-y: auto; overscroll-behavior: contain; padding: var(--space-5); background: var(--branco); border: 1px solid var(--linha); border-radius: var(--radius-lg); box-shadow: var(--sombra-flutuante); }
+@media (min-width: 768px) { .site-busca__lista { top: calc(100% + var(--space-2)); left: auto; right: 0; width: 420px; } }
 .site-busca__dica { color: var(--tinta-suave); font-size: 15px; line-height: 1.5; }
 .site-busca__vazio { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); color: var(--tinta); font-size: 16px; line-height: 1.5; }
 .site-busca__termo { font-weight: 500; overflow-wrap: anywhere; }

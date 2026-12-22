@@ -421,7 +421,19 @@
     else opcoes[atual - 1].focus();
   }
 
+  // No celular o campo é estreito e a frase inteira não cabe: o HTML traz o texto curto e, de 768 px para cima, entra o longo (no placeholder e no rótulo, para os dois dizerem o mesmo)
+  const buscaLarga = window.matchMedia('(min-width: 768px)');
+  const textoCurtoDaBusca = campoBusca.placeholder;
+
+  function ajustarTextoDaBusca() {
+    const texto = buscaLarga.matches ? campoBusca.dataset.placeholderLongo : textoCurtoDaBusca;
+    campoBusca.placeholder = texto;
+    formBusca.querySelector('label').textContent = texto;
+  }
+
   function inicializarBusca() {
+    ajustarTextoDaBusca();
+    buscaLarga.addEventListener('change', ajustarTextoDaBusca);
     campoBusca.addEventListener('input', () => {
       atualizarBusca();
       mostrarBusca(true);
