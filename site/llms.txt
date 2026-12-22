@@ -11,22 +11,22 @@
 
 ## Páginas
 
-- [Início](https://SITE_URL/): nova coleção, peças em alta, escolhas da casa, compra por peça, por modalidade e por cor, a história da loja, os atletas apoiados e como chegar.
-- [Todas as peças](https://SITE_URL/pecas/): o catálogo, com filtros por peça, modalidade e cor; o botão Ver valor de cada peça abre o WhatsApp com o nome e o link dela.
-- [Visite a loja](https://SITE_URL/#visite-a-loja): endereço, horário e rotas no Google Maps, no Waze e no Mapas da Apple.
-- [Apoio aos atletas](https://SITE_URL/#atletas): os vídeos da lutadora do UFC Ravena Kenoudy e do multicampeão de jiu-jitsu Marcos Borges, atletas que a Esmeralda apoia.
+- [Início](https://site-esmeralda.joaogabriel210503.workers.dev/): nova coleção, peças em alta, escolhas da casa, compra por peça, por modalidade e por cor, a história da loja, os atletas apoiados e como chegar.
+- [Todas as peças](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/): o catálogo, com filtros por peça, modalidade e cor; o botão Ver valor de cada peça abre o WhatsApp com o nome e o link dela.
+- [Visite a loja](https://site-esmeralda.joaogabriel210503.workers.dev/#visite-a-loja): endereço, horário e rotas no Google Maps, no Waze e no Mapas da Apple.
+- [Apoio aos atletas](https://site-esmeralda.joaogabriel210503.workers.dev/#atletas): os vídeos da lutadora do UFC Ravena Kenoudy e do multicampeão de jiu-jitsu Marcos Borges, atletas que a Esmeralda apoia.
 
 ## Peças do catálogo
 
-- [Conjunto Gola Alta e Saia-short Plissada Branco](https://SITE_URL/pecas/#conjunto-gola-alta-branco): conjunto branco, para academia e corrida, na nova coleção e em alta.
-- [Conjunto Blusa e Short-saia Azul-marinho](https://SITE_URL/pecas/#conjunto-azul-marinho): conjunto azul-marinho, para academia e jiu-jitsu, na nova coleção e nas escolhas da casa.
-- [Macaquinho Alça Fina Chocolate](https://SITE_URL/pecas/#macaquinho-chocolate): macaquinho chocolate, para academia e jiu-jitsu, em alta e nas escolhas da casa.
-- [Conjunto Top e Short Rosa](https://SITE_URL/pecas/#conjunto-rosa): conjunto rosa, para academia e corrida, na nova coleção e em alta.
-- [Macaquinho com Zíper Terracota](https://SITE_URL/pecas/#macaquinho-terracota): macaquinho terracota, para academia, na nova coleção e nas escolhas da casa.
-- [Macaquinho Alça Cruzada Preto com Debrum Branco](https://SITE_URL/pecas/#macaquinho-preto-debrum): macaquinho preto, para academia e jiu-jitsu, em alta e nas escolhas da casa.
-- [Bolsa Puffer Vinho](https://SITE_URL/pecas/#bolsa-vinho): bolsa vinho, na nova coleção e nas escolhas da casa.
-- [Jaqueta com Zíper Rosa](https://SITE_URL/pecas/#jaqueta-rosa): terceira peça rosa, para academia e corrida, na nova coleção.
-- [Jaqueta Cropped Caramelo](https://SITE_URL/pecas/#jaqueta-caramelo): terceira peça caramelo, para academia, em alta e nas escolhas da casa.
+- [Conjunto Gola Alta e Saia-short Plissada Branco](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#conjunto-gola-alta-branco): conjunto branco, para academia e corrida, na nova coleção e em alta.
+- [Conjunto Blusa e Short-saia Azul-marinho](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#conjunto-azul-marinho): conjunto azul-marinho, para academia e jiu-jitsu, na nova coleção e nas escolhas da casa.
+- [Macaquinho Alça Fina Chocolate](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#macaquinho-chocolate): macaquinho chocolate, para academia e jiu-jitsu, em alta e nas escolhas da casa.
+- [Conjunto Top e Short Rosa](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#conjunto-rosa): conjunto rosa, para academia e corrida, na nova coleção e em alta.
+- [Macaquinho com Zíper Terracota](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#macaquinho-terracota): macaquinho terracota, para academia, na nova coleção e nas escolhas da casa.
+- [Macaquinho Alça Cruzada Preto com Debrum Branco](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#macaquinho-preto-debrum): macaquinho preto, para academia e jiu-jitsu, em alta e nas escolhas da casa.
+- [Bolsa Puffer Vinho](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#bolsa-vinho): bolsa vinho, na nova coleção e nas escolhas da casa.
+- [Jaqueta com Zíper Rosa](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#jaqueta-rosa): terceira peça rosa, para academia e corrida, na nova coleção.
+- [Jaqueta Cropped Caramelo](https://site-esmeralda.joaogabriel210503.workers.dev/pecas/#jaqueta-caramelo): terceira peça caramelo, para academia, em alta e nas escolhas da casa.
 
 ## Contato
 
