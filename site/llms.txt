@@ -1,0 +1,34 @@
+# Esmeralda Moda Fitness
+
+> Loja de moda fitness feminina para academia, corrida e jiu-jitsu, na Galeria Avenida Center, em Feira de Santana (BA). O site não mostra preço e não tem carrinho: o valor de cada peça vem pelo WhatsApp, no botão Ver valor.
+
+- Endereço: Galeria Avenida Center, Av. Getúlio Vargas, 471, Ala B, Loja 27, ao lado da Lucidata. Feira de Santana, BA.
+- Horário: segunda a sexta, das 9h às 17h; sábado, das 9h às 16h; domingo, fechado.
+- WhatsApp: (75) 99860-4671.
+- Categorias: top, short, saia-short, legging, macaquinho, macacão, conjunto, blusa, terceira peça (jaqueta e corta-vento) e bolsa.
+- Cores: preto, azul-marinho, azul-bebê, rosa, terracota, chocolate e branco.
+- Atacado: em breve.
+
+## Páginas
+
+- [Início](https://SITE_URL/): nova coleção, peças em alta, escolhas da casa, compra por peça, por modalidade e por cor, a história da loja, os atletas apoiados e como chegar.
+- [Todas as peças](https://SITE_URL/pecas/): o catálogo, com filtros por peça, modalidade e cor; o botão Ver valor de cada peça abre o WhatsApp com o nome e o link dela.
+- [Visite a loja](https://SITE_URL/#visite-a-loja): endereço, horário e rotas no Google Maps, no Waze e no Mapas da Apple.
+- [Apoio aos atletas](https://SITE_URL/#atletas): os vídeos da lutadora do UFC Ravena Kenoudy e do multicampeão de jiu-jitsu Marcos Borges, atletas que a Esmeralda apoia.
+
+## Peças do catálogo
+
+- [Conjunto Gola Alta e Saia-short Plissada Branco](https://SITE_URL/pecas/#conjunto-gola-alta-branco): conjunto branco, para academia e corrida, na nova coleção e em alta.
+- [Conjunto Blusa e Short-saia Azul-marinho](https://SITE_URL/pecas/#conjunto-azul-marinho): conjunto azul-marinho, para academia e jiu-jitsu, na nova coleção e nas escolhas da casa.
+- [Macaquinho Alça Fina Chocolate](https://SITE_URL/pecas/#macaquinho-chocolate): macaquinho chocolate, para academia e jiu-jitsu, em alta e nas escolhas da casa.
+- [Conjunto Top e Short Rosa](https://SITE_URL/pecas/#conjunto-rosa): conjunto rosa, para academia e corrida, na nova coleção e em alta.
+- [Macaquinho com Zíper Terracota](https://SITE_URL/pecas/#macaquinho-terracota): macaquinho terracota, para academia, na nova coleção e nas escolhas da casa.
+- [Macaquinho Alça Cruzada Preto com Debrum Branco](https://SITE_URL/pecas/#macaquinho-preto-debrum): macaquinho preto, para academia e jiu-jitsu, em alta e nas escolhas da casa.
+- [Bolsa Puffer Vinho](https://SITE_URL/pecas/#bolsa-vinho): bolsa vinho, na nova coleção e nas escolhas da casa.
+- [Jaqueta com Zíper Rosa](https://SITE_URL/pecas/#jaqueta-rosa): terceira peça rosa, para academia e corrida, na nova coleção.
+- [Jaqueta Cropped Caramelo](https://SITE_URL/pecas/#jaqueta-caramelo): terceira peça caramelo, para academia, em alta e nas escolhas da casa.
+
+## Contato
+
+- [WhatsApp da Esmeralda](https://wa.me/5575998604671): valores, tamanhos e dúvidas sobre as peças.
+- [Instagram @esmeraldaamodafitness](https://www.instagram.com/esmeraldaamodafitness/): novidades, looks e a loja por dentro.
